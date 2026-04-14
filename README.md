@@ -1,188 +1,97 @@
-AI-Based Career Recommendation System
-Overview
+# 🎯 Career Recommendation System
 
-The AI-Based Career Recommendation System is a machine learning–powered application designed to recommend suitable career paths based on a user's skills, academic performance, interests, and personality traits. The system uses classification algorithms such as K-Nearest Neighbors (KNN), Decision Tree, Random Forest, or XGBoost to generate personalized career recommendations and perform skill gap analysis.
+## 📌 Overview
 
-This system helps students and job seekers make informed career decisions by providing data-driven insights and improvement suggestions.
+This project is a Machine Learning based Career Recommendation System that helps students choose suitable career paths based on their academic performance, study habits, and other personal attributes.
 
-Architecture
+The system takes user input, processes the data, and predicts the top 3 career options using a trained model. A Flask-based web application is used to provide an interactive interface.
 
-The system follows a layered architecture consisting of:
+---
 
-1. Presentation Layer (Frontend)
+## 🚀 Features
 
-User Interface (React / Next.js / Streamlit)
+* Predicts top 3 career options
+* Uses Machine Learning (Scikit-learn)
+* Web interface using Flask
+* Easy and user-friendly system
+* Real-time prediction
 
-Accepts user input:
+---
 
-Academic marks
+## 🛠️ Technologies Used
 
-Skills
+* Python
+* Flask
+* NumPy
+* Scikit-learn
+* HTML/CSS
 
-Interests / Resume text
+---
 
-Personality traits
+## 📊 Dataset Description
 
-Sends data to backend using HTTP POST
-Displays recommended careers and skill gap analysis
+Dataset Source:
+https://www.kaggle.com/datasets/noorsaeed/student-studeis-recommendation
 
-2. Application Layer (Backend)
+This dataset contains information about students enrolled in an academy, including their personal details, academic scores, extracurricular activities, and career aspirations.
 
-FastAPI Server (Python + Uvicorn)
+### 🔹 Features Information
 
-Handles:
+* **gender**: Gender of the student
+* **part_time_job**: Whether the student has a part-time job
+* **absence_days**: Number of days student was absent
+* **extracurricular_activities**: Participation in activities
+* **weekly_self_study_hours**: Weekly self-study hours
+* **math_score**: Score in Mathematics
+* **history_score**: Score in History
+* **physics_score**: Score in Physics
+* **chemistry_score**: Score in Chemistry
+* **biology_score**: Score in Biology
+* **english_score**: Score in English
+* **geography_score**: Score in Geography
+* **total_score**: Total marks obtained
+* **average_score**: Average marks
+* **career_aspiration**: Target career of student
 
-User input validation
+---
 
-JSON parsing
+## ⚠️ Note
 
-Data preprocessing
+Before using the dataset, preprocessing is required:
 
-API endpoint management
+* Handle missing values
+* Encode categorical variables
+* Scale numerical features
+* Split data into training and testing sets
 
-Modules:
+Also ensure privacy and ethical use of data when working with personal information.
 
-Preprocessing Unit
+---
 
-Handle missing values
+## 📂 Project Structure
 
-Encode categorical data
+career-recommendation-system/
+│── app.py
+│── train.py
+│── model.pkl
+│── requirements.txt
+│── README.md
+│── dataset.csv
+│── templates/
+│── images/
 
-Normalize marks
+---
 
-NLP Processing Unit
+## 🎯 Future Improvements
 
-Text cleaning
+* Improve UI/UX design
+* Use advanced ML models
+* Add personality-based recommendations
+* Deploy on cloud
 
-Tokenization
+---
 
-Stopword removal
+## 👨‍💻 Authors
 
-Skill extraction
-
-3. AI Processing Layer
-
-Feature Engineering Module
-
-Combine structured and text features
-
-Generate feature vector
-
-Recommender Engine
-
-Uses ML models (KNN, Decision Tree, Random Forest, XGBoost)
-
-Predict career category
-
-Generate confidence score
-
-Skill Gap Analysis Module
-
-Compare user skills with required skills
-
-Identify missing skills
-
-Suggest improvements
-
-Response Handler
-
-Returns recommendation results in JSON format
-
-4. Data Layer
-
-Contains:
-
-Career Dataset
-
-Career categories
-
-Required skills
-
-Salary data
-
-Course data
-
-Training Dataset
-
-Skills
-
-Marks
-
-Personality traits
-
-Career labels
-
-Model Registry
-
-Trained models (.pkl)
-
-Metadata
-
-Model weights
-
-User Database
-
-User inputs
-
-Feedback
-
-Personality flags
-
-Workflow
-
-User enters data via frontend
-
-Backend validates and preprocesses input
-
-NLP module extracts features from text
-
-Feature engineering combines structured and text features
-
-ML model predicts career recommendation
-
-Skill gap analysis identifies missing skills
-
-Results returned to frontend
-
-User views recommendations and suggestions
-
-Technologies Used
-Backend
-
-Python
-
-FastAPI
-
-Uvicorn
-
-Scikit-learn
-
-Pandas
-
-NumPy
-
-Machine Learning
-
-KNN
-
-Decision Tree
-
-Random Forest
-
-XGBoost
-
-NLP
-
-NLTK / spaCy
-
-TF-IDF Vectorizer
-
-Frontend
-
-React / Next.js / Streamlit
-
-Database
-
-CSV / JSON
-
-Model Registry (.pkl)
+* Harsehaj Singh
+* Nihal
